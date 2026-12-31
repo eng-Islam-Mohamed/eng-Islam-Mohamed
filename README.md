@@ -32,6 +32,7 @@
 <a href="https://world-between-your-hands.vercel.app"><img src="./docs/assets/svg/system/molecule_lab.svg" width="32%" alt="WorldLens — explore countries with AI" /></a>
 <a href="https://github.com/eng-Islam-Mohamed/The-Impostor"><img src="./docs/assets/svg/system/model_forge.svg" width="32%" alt="The Impostor — Flutter multiplayer party game" /></a>
 </p>
+<p align="center"><samp>「 <a href="https://github.com/eng-Islam-Mohamed/AsciiLive/tree/feat/rust-native-host"><b>AsciiLive in Rust</b></a>: a Windows app rebuilt to need 29 MB of memory instead of 769 MB 」</samp></p>
 <p align="center">
 <a href="./docs/pages/PROJECTS.md"><img src="./docs/assets/svg/system/explore_labs_button.svg" width="34%" alt="Explore my projects" /></a>
 </p>
